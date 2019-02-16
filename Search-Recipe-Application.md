@@ -43,6 +43,9 @@ Developing an Angular application for viewing calorie and weight details for a g
 3) Search with Validation:
 ![](https://github.com/sindhusha-t/Search-Recipe-App/raw/master/screenshots/Search%20Validation.png)
 
+# Component Diagram:
+![](https://github.com/sindhusha-t/Search-Recipe-App/raw/master/screenshots/Component%20Diagram.png)
+
 # Issues/Limitations:
 1) The API URL-2 given in the assignment seems to not work. So we used a different free API service for the functionality to work.
 Added following tag in index.html file   
